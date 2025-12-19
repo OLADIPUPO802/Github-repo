@@ -1,0 +1,110 @@
+
+    /* ------- Reset & base ------- */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html,body { height: 100%; }
+    body {
+      font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #706565;
+      color: #222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+    .menu-bar{
+      background-color: #212b38;
+      height: 80px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;}
+    .logo{
+      color: white;
+      font-size: 30px;
+    }
+    .logo span{
+      color:#0073ff;
+    }
+    .menu-bar ul {
+      list-style: none;
+      display: flex;
+    }
+    .menu-bar ul li {
+      padding: 10px 30px;
+      position: relative;
+    }
+    .menu-bar ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 20px;
+    }
+    .menu-bar ul li a:hover {
+      color: #0073ff;
+    }
+    .dropdown-menu{
+      display: none;
+    }
+    .menu-bar ul li:hover .dropdown-menu{
+      display: block;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      background-color: #212b38;
+
+    }
+    .menu-bar ul li:hover .dropdown-menu ul{
+      display: block;
+      margin: 10px;
+    }
+    .menu-bar ul li:hover .dropdown-menu li{
+      width: 150px;
+      padding: 10px;
+    }
+    .fas{
+      margin-left: 10px;
+      float: right;
+      padding-top: 3px;
+      
+    }
+    .dropdown-menu-2{
+      display: none;
+    }
+     .dropdown-menu ul li:hover .dropdown-menu-2{
+      display: block;
+      position: absolute;
+      left: 150px;
+      top: 0;
+      background-color: #212b38;
+    }
+    .hero{
+      height: calc(100vh - 80px);
+      background-image: url(TGP-CHOIR.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+
+
+    }
+    @media (max-width: 600px) {
+  .logo {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+  .menu-bar {
+    padding: 0 0;
+  }
+
+  .menu-bar ul li a {
+    font-size: 16px;
+  }
+}
+
+    nav {
+      max-width: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+    }

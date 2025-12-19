@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css-tutorial.css">
+</head>
+<body>
+      <header>
+        <h1>Contact Us</h1>
+        <nav>
+            <ul>
+                 <li><a href="/">Home</a></li>
+                <li><a href="/#About">About Domino's Pizza</a></li>
+                <li><a href="project.html">Our Menu</a></li>
+                <li><a href="hours.html">Store Hours</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <figure>
+                <img src="images/mac and cheese.jpg" alt="mac and cheese" loading="lazy"
+                width="300" id="mac">
+                <figcaption>Mac And Cheese</figcaption>
+            </figure>
+            
+            
+              <section>
+                <h2>Our Contact Form</h2>
+                <form action="https://httpbin.org/get" method="get">
+                <fieldset>
+                <legend>Send Us A Message</legend>
+                <p> 
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" id="name" placeholder="your name" required>
+                </p>
+                <p><label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="your email" required>
+                </p>
+
+                <label for="message">Your Message</label>
+                <br>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="Type Your Message Here" required></textarea>
+                </fieldset>
+                <br>
+                <button type="submit">Send</button>
+                <button type="reset">Reset</button>
+                </form>
+            </section>
+        
+      
+        </article>
+    </main>
+</body>
+</html>
